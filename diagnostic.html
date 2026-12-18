@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="A free, self-paced interactive course on AI governance built on international standards.">
+<title>Diagnostic: AI Governance and Regulation</title>
+<link rel="preconnect" href="https://api.fontshare.com"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://api.fontshare.com/v2/css?f[]=general-sans@400,500,600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600&family=Geist+Mono:wght@400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css"></head>
+<body>
+<header class="top"><div class="wrap"><div class="crumb"><a href="index.html">AI Governance and Regulation</a> <span class="muted">/</span> Diagnostic</div><div class="progressbar" aria-label="Course progress"><span></span></div><span data-pct class="muted"></span></div></header>
+<main><div class="wrap">
+<h1>Personalise your learning path</h1>
+<p class="meta">Diagnostic, about 3 minutes.</p>
+<p class="lead">There are no marks here. Answer honestly, and pick "I'm not sure" rather than guessing, so your path fits you.</p>
+<div class="card">
+  <h2 style="margin-top:0">1. Which best describes your role?</h2>
+  <div class="choice-row" id="roles"></div>
+</div>
+<h2>2. What do you already know?</h2>
+<div id="quiz"></div>
+<div id="result" class="card" style="display:none"></div>
+</div></main>
+<footer><div class="wrap"><p>AI Governance and Regulation, a self-paced course by Prajindra. Content current as of December 2026. Licensed CC BY 4.0. Educational material, not legal advice.</p></div></footer>
+<script src="assets/js/core.js"></script><script src="assets/js/course.js"></script>
+<script>
+Course.init(COURSE);
+const roleWrap = document.getElementById('roles');
+Object.entries(Course.roles).forEach(([k,v])=>{
+  const b = document.createElement('button'); b.className = 'btn ' + (Course.s.role===k ? '' : 'ghost'); b.textContent = v;
+  b.addEventListener('click', ()=>{ Course.s.role = k; Course.save(); roleWrap.querySelectorAll('button').forEach(x=>x.classList.add('ghost')); b.classList.remove('ghost'); });
+  roleWrap.appendChild(b);
+});
+const NS = "I'm not sure";
+const Q = [
+ {tag:'l1', q:'A recruitment algorithm learns to downgrade CVs from women because past hires were mostly men. Which governance principle failed most directly?', opts:['Fairness and non-discrimination','Energy efficiency','Intellectual property',NS], a:0},
+ {tag:'l1', q:'Who is responsible when an organisation\'s AI chatbot gives customers wrong information?', opts:['The AI itself','The organisation that deploys it','Nobody, since it was automated',NS], a:1},
+ {tag:'l2', q:'Which international instrument on AI ethics was adopted by all UNESCO member states in 2021?', opts:['The Recommendation on the Ethics of Artificial Intelligence','ISO/IEC 42001','The Geneva Conventions',NS], a:0},
+ {tag:'l2', q:'What is ISO/IEC 42001?', opts:['A certifiable management system standard for AI','A data privacy law','A programming standard for neural networks',NS], a:0},
+ {tag:'l3', q:'In risk-based AI regulation, an AI system that screens job applicants is usually treated as:', opts:['Minimal risk','High risk','Always banned',NS], a:1},
+ {tag:'l3', q:'An AI suggests medical diagnoses, and a wrong answer could seriously harm a patient. How much human involvement is appropriate?', opts:['None, if the model is accurate','A human should review and approve each decision','A human should check once a year',NS], a:1},
+ {tag:'l4', q:'The four core functions of the NIST AI Risk Management Framework are:', opts:['Plan, Do, Check, Act','Govern, Map, Measure, Manage','Identify, Protect, Detect, Respond',NS], a:1},
+ {tag:'l4', q:'What is usually the first step in building an AI governance programme?', opts:['Buying an AI monitoring tool','Building an inventory of the AI systems in use','Banning all AI tools',NS], a:1}
+];
+Course.quiz(document.getElementById('quiz'), Q, {name:'d', hideFeedback:true, onDone:(r)=>{
+  const res = document.getElementById('result'); res.style.display = 'block';
+  let html = '<h2 style="margin-top:0">Your personalised path</h2><table><tr><th>Lesson</th><th>Diagnostic</th><th>Your path</th></tr>';
+  COURSE.lessons.forEach(l=>{
+    const t = r.byTag[l.id] || {c:0,n:2}; const path = t.c === t.n ? 'review' : 'core'; Course.s.path[l.id] = path;
+    html += '<tr><td>' + l.title + '</td><td>' + t.c + ' / ' + t.n + '</td><td><span class="pill ' + path + '">' + (path==='core'?'Core: study in full':'Quick review') + '</span></td></tr>';
+  });
+  html += '</table>';
+  if(!Course.s.role) html += '<p class="callout warn">Tip: choose your role above so lessons can show examples for you.</p>';
+  html += '<p>Lessons marked <em>Quick review</em> open with a summary and a self-check, so you can move faster. You can still study everything in full.</p><a class="btn" href="index.html">See my path</a> <a class="btn ghost" href="lesson-1.html">Start Lesson 1</a>';
+  res.innerHTML = html; Course.markDone('diagnostic'); res.scrollIntoView({behavior:'smooth'});
+}});
+</script>
+</body></html>

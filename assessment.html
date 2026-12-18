@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="A free, self-paced interactive course on AI governance built on international standards.">
+<title>Final assessment: AI Governance and Regulation</title>
+<link rel="preconnect" href="https://api.fontshare.com"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://api.fontshare.com/v2/css?f[]=general-sans@400,500,600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600&family=Geist+Mono:wght@400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css"></head>
+<body>
+<header class="top"><div class="wrap"><div class="crumb"><a href="index.html">AI Governance and Regulation</a> <span class="muted">/</span> Final assessment</div><div class="progressbar" aria-label="Course progress"><span></span></div><span data-pct class="muted"></span></div></header>
+<main><div class="wrap">
+<div class="noprint">
+<h1>Final assessment</h1>
+<p class="meta">Final assessment, about 20 minutes.</p>
+<p class="lead">12 scenario questions covering all four lessons. You get feedback after each answer. Score 80% (10 of 12) or more to get your certificate. You can retake it as often as you like.</p>
+<div id="quiz"></div>
+<div id="result" class="card" style="display:none"></div>
+</div>
+<div id="cert" style="display:none"></div>
+</div></main>
+<footer><div class="wrap"><p>AI Governance and Regulation, a self-paced course by Prajindra. Content current as of December 2026. Licensed CC BY 4.0. Educational material, not legal advice.</p></div></footer>
+<script src="assets/js/core.js"></script><script src="assets/js/course.js"></script>
+<script>
+Course.init(COURSE);
+const Q = [
+ {tag:'l1', q:'A retailer\'s AI pricing tool charges higher prices in poorer neighbourhoods. The vendor says the model is "just following the data". Which response reflects good AI governance?', opts:['Accept it, because the outcome comes from the data','Treat it as a fairness issue the retailer is accountable for, investigate and fix it','Turn off logging so there is no record'], a:1, why:'Organisations remain accountable for their AI. Biased outcomes from historical data are a fairness failure to investigate and correct.'},
+ {tag:'l1', q:'A customer cannot find out why an AI rejected their insurance claim, and there is no way to appeal. Which two principles are most at risk?', opts:['Transparency and human oversight','Energy efficiency and speed','Intellectual property and branding'], a:0, why:'People should understand the main reasons for AI decisions and be able to challenge them through human review.'},
+ {tag:'l1', q:'In the four-layer governance stack, where do bias tests, model cards and evaluation benchmarks belong?', opts:['Principles and values','Laws and treaties','Technical standards and tools'], a:2, why:'Technical standards and tools produce the evidence that the higher layers rely on.'},
+ {tag:'l2', q:'A government ministry wants its AI policy to rest on values agreed by almost every country in the world. Which instrument fits best?', opts:['The UNESCO Recommendation on the Ethics of AI','ISO/IEC 22989','A vendor\'s terms of service'], a:0, why:'The UNESCO Recommendation was adopted by all 193 member states in 2021.'},
+ {tag:'l2', q:'What is the first legally binding international treaty on AI?', opts:['The OECD AI Principles','The Council of Europe Framework Convention on AI','The G7 Hiroshima Code of Conduct'], a:1, why:'Opened for signature in September 2024, it binds the states that ratify it. The others are voluntary.'},
+ {tag:'l2', q:'Your team needs a free, practical framework to start managing AI risk next week. Which is the best starting point?', opts:['NIST AI RMF and its Playbook','A national election law','ISO/IEC 42001 certification audit'], a:0, why:'NIST AI RMF is free, practical and comes with a Playbook of suggested actions. Certification takes longer to prepare.'},
+ {tag:'l3', q:'A company wants cameras and AI to detect whether call-centre staff are frustrated, to manage performance. How do risk-based laws such as the EU AI Act treat this?', opts:['Allowed with a notice','Banned: emotion recognition in the workplace','Minimal risk'], a:1, why:'Emotion recognition at work is prohibited under the EU AI Act, except for medical or safety reasons.'},
+ {tag:'l3', q:'An AI system decides which students are admitted to a university. What risk level and safeguards are most appropriate?', opts:['Minimal risk; no safeguards needed','High risk; impact assessment, bias testing, documentation and human oversight','Limited risk; a disclosure notice is enough'], a:1, why:'Education and admissions significantly affect people\'s lives and are commonly treated as high risk.'},
+ {tag:'l3', q:'Your marketing team creates realistic videos of a fictional spokesperson with AI. What do most AI laws and frameworks now expect?', opts:['Nothing at all','Label the content as AI-generated','A full high-risk assessment'], a:1, why:'Most AI laws and frameworks now expect AI-generated content to be labelled and deepfakes disclosed. China, the EU and South Korea already require it.'},
+ {tag:'l3', q:'A country has no single AI law, but its data, finance and competition regulators each apply shared AI principles in their sectors. Which approach is this?', opts:['Comprehensive AI law','Principles and sector regulators','Targeted technology rules'], a:1, why:'This is the principles and sector-regulator model.'},
+ {tag:'l4', q:'A company has an AI policy, but nobody knows which teams use AI. Which building block is missing most urgently?', opts:['AI inventory','Content provenance','Marketing strategy'], a:0, why:'Without an inventory, the policy cannot be applied: you cannot govern what you cannot see.'},
+ {tag:'l4', q:'You run one impact assessment process that satisfies ISO/IEC 42001, NIST AI RMF and two countries\' laws. What is the tool that maps one control to many requirements called?', opts:['A crosswalk','A watermark','A sandbox'], a:0, why:'A crosswalk maps each control to the frameworks and laws it satisfies.'}
+];
+Course.quiz(document.getElementById('quiz'), Q, {name:'fa', onDone:(r)=>{
+  const pct = Math.round(100*r.correct/r.total), pass = pct >= 80;
+  const res = document.getElementById('result'); res.style.display = 'block';
+  let html = '<h2 style="margin-top:0">' + (pass ? 'You passed: ' : 'Your score: ') + r.correct + ' / ' + r.total + ' (' + pct + '%)</h2><table><tr><th>Lesson</th><th>Score</th><th></th></tr>';
+  COURSE.lessons.forEach(l=>{ const t = r.byTag[l.id]; const ok = t.c === t.n;
+    html += '<tr><td>' + l.title + '</td><td>' + t.c + ' / ' + t.n + '</td><td>' + (ok ? '<span class="pill done">Strong</span>' : '<a href="' + l.href + '">Revisit this lesson</a>') + '</td></tr>'; });
+  html += '</table>';
+  if(pass){ html += '<h3>Get your certificate</h3><p>Enter your name as it should appear:</p><input type="text" id="nm" placeholder="Your full name"> <button class="btn" id="mk">Create certificate</button>'; }
+  else { html += '<p>You need 80% to pass. Revisit the lessons flagged above, then <a href="assessment.html">retake the assessment</a>.</p>'; }
+  res.innerHTML = html; res.scrollIntoView({behavior:'smooth'});
+  if(pass){ Course.markDone('assessment'); Course.s.score = pct; Course.save();
+    document.getElementById('mk').addEventListener('click', ()=>{
+      const name = document.getElementById('nm').value.trim(); if(!name) return;
+      const c = document.getElementById('cert'); c.style.display = 'block';
+      c.innerHTML = '<div class="card" style="text-align:center;padding:var(--space-2xl) var(--space-xl);border:6px double var(--color-ink)"><p class="meta">Certificate of completion</p><p>This certifies that</p><h1 id="cn" style="max-width:none;margin:var(--space-md) auto"></h1><p>has successfully completed the self-paced course</p><h2 style="max-width:none;margin:var(--space-xs) auto">AI Governance and Regulation</h2><p class="muted">Global AI principles, international standards (ISO/IEC 42001, NIST AI RMF), risk-based regulation and governance programmes</p><p>Final assessment score: <strong>' + pct + '%</strong>. Date: <strong id="cd"></strong></p></div><p class="noprint" style="text-align:center"><button class="btn" id="pr">Print or save as PDF</button></p>';
+      c.querySelector('#cn').textContent = name; c.querySelector('#cd').textContent = new Date().toLocaleDateString(undefined,{day:'numeric',month:'long',year:'numeric'});
+      c.querySelector('#pr').addEventListener('click', ()=>{ try{ window.print(); }catch(e){} });
+      c.scrollIntoView({behavior:'smooth'});
+    });
+  }
+}});
+</script>
+</body></html>

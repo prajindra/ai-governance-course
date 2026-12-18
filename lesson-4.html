@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="A free, self-paced interactive course on AI governance built on international standards.">
+<title>Lesson 4: AI Governance and Regulation</title>
+<link rel="preconnect" href="https://api.fontshare.com"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://api.fontshare.com/v2/css?f[]=general-sans@400,500,600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600&family=Geist+Mono:wght@400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css"></head>
+<body>
+<header class="top"><div class="wrap"><div class="crumb"><a href="index.html">AI Governance and Regulation</a> <span class="muted">/</span> Lesson 4</div><div class="progressbar" aria-label="Course progress"><span></span></div><span data-pct class="muted"></span></div></header>
+<main><div class="wrap">
+<h1>Building an AI governance programme</h1>
+<p class="meta">Lesson 4 of 4, about 45 minutes. New term? See the <a href="glossary.html">glossary</a>.</p>
+<p><span id="path-badge" class="pill"></span></p>
+<div class="callout tip" id="review-box" style="display:none"><strong>Quick review path.</strong> Complete the maturity self-assessment and the roles activity, then go to the final assessment.</div>
+
+<h2>The hook</h2>
+<div class="card"><p>The CEO asks a simple question at a board meeting: <em>"How many AI systems do we use, and which ones could get us into trouble?"</em> Nobody can answer. Marketing uses three generative AI tools, HR bought a CV-screening product, and IT has a chatbot in testing. This is the most common starting point everywhere in the world, and it is fixable in a few months with a structured programme.</p></div>
+
+<h2>The seven building blocks</h2>
+<p>Click each block. Together they form a governance programme aligned with ISO/IEC 42001 and NIST AI RMF, which you can map to any country's laws.</p>
+<div class="grid g4" id="blocks"></div>
+<div class="card" id="block-d"><p class="muted">Select a building block.</p></div>
+
+<h2>Two frameworks you will hear about</h2>
+<div class="grid g2">
+  <div class="card">
+    <h3 style="margin-top:0">NIST AI Risk Management Framework</h3>
+    <p>Published by the US National Institute of Standards and Technology in January 2023. Free, voluntary and used worldwide. Click a function.</p>
+    <svg viewBox="-130 -130 260 260" width="100%" id="nist" role="img" aria-label="NIST AI RMF functions"></svg>
+    <div class="callout" id="nist-d">Govern sits at the centre because it runs through all the others.</div>
+  </div>
+  <div class="card">
+    <h3 style="margin-top:0">ISO/IEC 42001</h3>
+    <p>Published in December 2023, the first international <strong>management system standard for AI</strong>. Like ISO 27001 for information security, organisations can be <strong>certified</strong> against it by an accredited auditor.</p>
+    <ul>
+      <li>Sets up an <strong>AI management system</strong>: policy, objectives, roles, risk and impact assessment, and continual improvement</li>
+      <li>Follows the <strong>Plan, Do, Check, Act</strong> cycle</li>
+      <li>Includes a set of reference controls in Annex A, such as AI impact assessment, data management and responsible use</li>
+      <li>Certification is a strong, visible trust signal for clients and regulators</li>
+    </ul>
+    <div class="callout tip"><strong>How they fit:</strong> NIST AI RMF tells you <em>what</em> good AI risk management looks like. ISO/IEC 42001 gives you a <em>certifiable system</em> to run it. Many organisations use both and map them to the laws in each market they serve.</div>
+  </div>
+</div>
+
+<h2>One programme, many requirements</h2>
+<p>A single well-designed control can satisfy several frameworks and laws at once. This is called a <strong>crosswalk</strong>. Here are three examples.</p>
+<div class="card" style="overflow-x:auto"><table>
+  <tr><th>Your control</th><th>ISO/IEC 42001</th><th>NIST AI RMF</th><th>Typical legal requirement</th></tr>
+  <tr><td>AI register of all systems</td><td>Scope and AI system inventory</td><td>Govern, Map</td><td>Registration or documentation duties for high-risk AI</td></tr>
+  <tr><td>Impact assessment before launch</td><td>AI system impact assessment (guided by ISO/IEC 42005)</td><td>Map</td><td>Risk, impact or fundamental-rights assessments</td></tr>
+  <tr><td>Named human reviewer with override power</td><td>Roles, responsibilities and human oversight controls</td><td>Govern, Manage</td><td>Human oversight duties for high-risk AI</td></tr>
+</table></div>
+
+<h2>Tool: AI governance maturity self-assessment</h2>
+<p>Rate your organisation (or one you know) from 1 (nothing in place) to 5 (mature and measured). Your radar chart and top three priorities update as you go.</p>
+<div class="card">
+  <div class="grid g2">
+    <div id="sliders"></div>
+    <div><svg viewBox="-160 -150 320 300" width="100%" id="radar" role="img" aria-label="Maturity radar chart"></svg></div>
+  </div>
+  <h3>Your top three priorities</h3>
+  <ol id="prio"></ol>
+</div>
+
+<h2>Key facts to remember</h2>
+<p>The facts the quizzes and the final assessment draw on, in one place. Some of it also appears inside the tools above.</p>
+<div class="card" style="overflow-x:auto"><table>
+<tr><th>Topic</th><th>What to remember</th></tr>
+<tr><td><strong>Seven building blocks</strong></td><td>B1 strategy and policy, B2 roles and accountability, B3 AI inventory, B4 risk assessment, B5 controls and testing, B6 monitoring and incidents, B7 training and culture.</td></tr>
+<tr><td><strong>Where to start</strong></td><td>Build the AI inventory first. A policy cannot be applied if nobody knows which teams use AI: you cannot govern what you cannot see.</td></tr>
+<tr><td><strong>NIST AI RMF functions</strong></td><td>Govern (culture, policies, roles), Map (context and risks of each system), Measure (tests and metrics, including bias and robustness), Manage (treating and monitoring risks).</td></tr>
+<tr><td><strong>Certification</strong></td><td>ISO/IEC 42001 is the framework an organisation can be formally certified against, by an accredited third party.</td></tr>
+<tr><td><strong>Crosswalk</strong></td><td>A table that maps each of your controls to the frameworks and laws it satisfies, so one programme meets many requirements.</td></tr>
+<tr><td><strong>Three lines</strong></td><td>The business owns the AI, risk and compliance functions (such as the governance committee) oversee it, and internal audit independently checks it, all under the board.</td></tr>
+</table></div>
+
+<h2>Activity: who is responsible?</h2>
+<p>Good governance needs clear roles, often described as "three lines": the business that owns the AI, risk and compliance functions that oversee it, and internal audit that independently checks it, all under the board.</p>
+<div id="sorter"></div>
+
+<div data-role="governance" class="callout role"><strong>For governance, risk and compliance:</strong> start with a 90-day plan: weeks 1 to 4 build the inventory, weeks 5 to 8 classify risk and fill gaps for the riskiest systems, weeks 9 to 12 approve the policy and launch training.</div>
+<div data-role="technical" class="callout role"><strong>For technical and product roles:</strong> build governance into your pipeline: a model card template in the repository, automated bias and robustness tests in CI, and production monitoring with alerts for drift.</div>
+<div data-role="leader" class="callout role"><strong>For leaders:</strong> the board should approve the AI policy and risk appetite and receive regular reports on high-risk AI, incidents and progress, just as it does for cybersecurity.</div>
+
+<h2>Check your understanding</h2>
+<div id="check"></div>
+
+<h2>Key takeaways</h2>
+<div class="card"><ul class="takeaways">
+  <li>Start with an AI inventory: you cannot govern what you cannot see.</li>
+  <li>Seven building blocks: strategy and policy, roles, inventory, risk assessment, controls and testing, monitoring and incidents, and training and culture.</li>
+  <li>NIST AI RMF (Govern, Map, Measure, Manage) describes good practice; ISO/IEC 42001 provides a certifiable management system.</li>
+  <li>Clear roles across the board, the business, risk and compliance, and internal audit make governance work in practice.</li>
+  <li>A crosswalk lets one well-designed programme satisfy many frameworks and national laws at once.</li>
+</ul></div>
+<h3>Further reading</h3>
+<ul>
+  <li><a href="https://www.nist.gov/itl/ai-risk-management-framework" target="_blank" rel="noopener">NIST AI Risk Management Framework</a></li>
+  <li><a href="https://www.iso.org/standard/42001" target="_blank" rel="noopener">ISO/IEC 42001:2023</a></li>
+  <li><a href="https://www.iso.org/standard/42005" target="_blank" rel="noopener">ISO/IEC 42005:2025 (AI system impact assessment)</a></li>
+</ul>
+<p class="noprint"><button class="btn" id="complete">Mark lesson complete</button></p>
+<div class="lesson-nav noprint" id="lesson-nav"></div>
+</div></main>
+<footer><div class="wrap"><p>AI Governance and Regulation, a self-paced course by Prajindra. Content current as of December 2026. Licensed CC BY 4.0. Educational material, not legal advice.</p></div></footer>
+<script src="assets/js/core.js"></script><script src="assets/js/course.js"></script>
+<script>
+Course.init(COURSE); Course.lessonFooter('l4');
+if(Course.s.path.l4==='review') document.getElementById('review-box').style.display='block';
+const B = [
+ ['B1','Strategy and policy','An AI policy approved by leadership that states where AI may and may not be used, the organisation\'s risk appetite, and the principles it commits to.','Write and approve a one-page AI policy and acceptable-use rules for generative AI tools.'],
+ ['B2','Roles and accountability','A named owner for every AI system, a cross-functional AI governance committee (legal, risk, data, IT, HR, business) and board oversight.','Set up an AI governance committee with terms of reference and a named owner for each system.'],
+ ['B3','AI inventory','A register of every AI system in use or development, including bought-in tools and AI features inside existing software.','Run an AI discovery survey across departments and build a central AI register.'],
+ ['B4','Risk assessment and classification','Each system is assessed for risk (using a risk-tier model like the one in Lesson 3) and for its impact on people (ISO/IEC 42005), before launch and whenever it changes.','Adopt a standard AI risk and impact assessment template and apply it to every new use case.'],
+ ['B5','Controls and testing','Proportionate controls: data quality checks, bias and robustness testing, documentation, human oversight, security and vendor due diligence.','Define minimum controls per risk tier and test your highest-risk systems first (open-source testing toolkits can help).'],
+ ['B6','Monitoring and incidents','Ongoing monitoring of performance, drift and complaints, plus a process to report, investigate and fix AI incidents.','Create an AI incident process and add AI systems to regular performance reviews.'],
+ ['B7','Training and culture','AI literacy for all staff, deeper training for owners and reviewers, and a culture where people raise concerns.','Launch AI literacy training for all staff and role-based training for AI owners.']
+];
+const bw = document.getElementById('blocks');
+B.forEach((b,i)=>{ const c = document.createElement('div'); c.className = 'card'; c.style.cursor = 'pointer'; c.style.margin = 0; c.tabIndex = 0;
+  c.innerHTML = '<span class="code"></span><strong style="display:block;font-size:var(--text-lg);line-height:1.25"></strong>'; c.querySelector('.code').textContent = b[0]; c.querySelector('strong').textContent = b[1];
+  const sel = ()=>{ bw.querySelectorAll('.card').forEach(x=>x.style.outline=''); c.style.outline = '3px solid var(--brand)'; const d = document.getElementById('block-d'); d.innerHTML = '<h3 style="margin-top:0"></h3><p></p><p class="callout tip" style="margin:0"><strong>First step:</strong> <span></span></p>'; d.querySelector('h3').textContent = b[1] + ' (' + b[0] + ')'; d.querySelector('p').textContent = b[2]; d.querySelector('span').textContent = b[3]; };
+  c.addEventListener('click', sel); c.addEventListener('keydown', e=>{ if(e.key==='Enter') sel(); }); bw.appendChild(c); });
+/* NIST */
+const N = {
+ Govern:'GOVERN: build a culture of risk management. Policies, accountability, roles, training, and processes for working with third parties. It runs through all the other functions.',
+ Map:'MAP: understand the context. What is the AI for, who could it affect, what could go wrong, and what laws apply?',
+ Measure:'MEASURE: assess and track risks with tests and metrics, such as accuracy, bias, robustness, security and explainability.',
+ Manage:'MANAGE: act on the risks. Prioritise, treat, transfer or accept them, respond to incidents and improve over time.'
+};
+const nist = document.getElementById('nist'); let ns = '';
+[['Map',-90,'var(--series-4)'],['Measure',30,'var(--series-2)'],['Manage',150,'var(--series-3)']].forEach(([n,ang,c])=>{ const a = ang*Math.PI/180; const x = 82*Math.cos(a), y = 82*Math.sin(a);
+  ns += '<g class="nf" data-n="'+n+'" style="cursor:pointer"><circle cx="'+x.toFixed(1)+'" cy="'+y.toFixed(1)+'" r="42" fill="'+c+'"/><text x="'+x.toFixed(1)+'" y="'+(y+5).toFixed(1)+'" text-anchor="middle" fill="var(--color-plate)" font-weight="700" font-size="15">'+n+'</text></g>'; });
+ns = '<circle r="82" fill="none" stroke="var(--color-rule)" stroke-width="10"/>' + ns + '<g class="nf" data-n="Govern" style="cursor:pointer"><circle r="40" fill="var(--series-1)"/><text y="5" text-anchor="middle" fill="var(--color-plate)" font-weight="700" font-size="15">Govern</text></g>';
+nist.innerHTML = ns;
+nist.querySelectorAll('.nf').forEach(g=>g.addEventListener('click', ()=>{ document.getElementById('nist-d').textContent = N[g.dataset.n]; nist.querySelectorAll('.nf').forEach(x=>x.setAttribute('opacity','.5')); g.setAttribute('opacity','1'); }));
+/* Maturity radar */
+Course.s.maturity = Course.s.maturity || B.map(()=>2);
+const sl = document.getElementById('sliders');
+B.forEach((b,i)=>{ const w = document.createElement('div'); w.style.marginBottom = '6px'; w.innerHTML = '<label style="font-size:.92rem"><span></span>: <strong></strong></label><input type="range" min="1" max="5">';
+  w.querySelector('span').textContent = b[1]; const inp = w.querySelector('input'); inp.value = Course.s.maturity[i]; w.querySelector('strong').textContent = inp.value;
+  inp.addEventListener('input', ()=>{ Course.s.maturity[i] = +inp.value; w.querySelector('strong').textContent = inp.value; Course.save(); radar(); }); sl.appendChild(w); });
+function radar(){
+  const n = B.length, R = 110, pt = (i,v)=>{ const a = (i/n)*2*Math.PI - Math.PI/2; return [(R*v/5)*Math.cos(a), (R*v/5)*Math.sin(a)]; };
+  let s = '';
+  for(let lv=1; lv<=5; lv++){ s += '<polygon points="' + B.map((_,i)=>pt(i,lv).map(v=>v.toFixed(1)).join(',')).join(' ') + '" fill="none" stroke="var(--color-rule)"/>'; }
+  B.forEach((b,i)=>{ const [x,y] = pt(i,5); s += '<line x1="0" y1="0" x2="'+x.toFixed(1)+'" y2="'+y.toFixed(1)+'" stroke="var(--color-rule)"/>'; const [lx,ly] = pt(i,6.1); s += '<text x="'+lx.toFixed(1)+'" y="'+(ly+4).toFixed(1)+'" text-anchor="middle" font-size="11" fill="var(--color-muted)">'+b[0]+'</text>'; });
+  s += '<polygon points="' + Course.s.maturity.map((v,i)=>pt(i,v).map(x=>x.toFixed(1)).join(',')).join(' ') + '" fill="rgba(47,91,234,.25)" stroke="var(--series-1)" stroke-width="2.5"/>';
+  Course.s.maturity.forEach((v,i)=>{ const [x,y] = pt(i,v); s += '<circle cx="'+x.toFixed(1)+'" cy="'+y.toFixed(1)+'" r="4" fill="var(--series-1)"/>'; });
+  document.getElementById('radar').innerHTML = s;
+  const pr = document.getElementById('prio'); pr.innerHTML = '';
+  B.map((b,i)=>[Course.s.maturity[i], i]).sort((a,b)=>a[0]-b[0] || a[1]-b[1]).slice(0,3).forEach(([v,i])=>{ const li = document.createElement('li'); li.innerHTML = '<strong></strong> (scored <span></span>/5): '; li.querySelector('strong').textContent = B[i][1]; li.querySelector('span').textContent = v; li.append(B[i][3]); pr.appendChild(li); });
+}
+radar();
+Course.sorter(document.getElementById('sorter'), [
+ {t:'Approve the AI policy and risk appetite', bin:'board', why:'Setting direction and risk appetite is a board responsibility.'},
+ {t:'Review and classify new AI use cases', bin:'comm', why:'The cross-functional governance committee (second line) reviews and classifies use cases.'},
+ {t:'Monitor a model\'s accuracy and drift every month', bin:'owner', why:'The business owner of the AI system (first line) runs it day to day.'},
+ {t:'Independently test whether AI controls work', bin:'audit', why:'Internal audit (third line) gives independent assurance.'},
+ {t:'Complete the risk assessment for their own AI tool', bin:'owner', why:'The system owner completes the assessment; the committee reviews it.'},
+ {t:'Receive quarterly reports on high-risk AI and incidents', bin:'board', why:'The board oversees AI risk through regular reporting.'},
+ {t:'Maintain the AI policy and the central AI register', bin:'comm', why:'The governance function keeps the policy and register up to date.'},
+ {t:'Report to the audit committee on AI control gaps', bin:'audit', why:'Internal audit reports its independent findings to the audit committee.'}
+], [{id:'board',label:'Board',color:'var(--color-ink)'},{id:'comm',label:'AI governance committee',color:'var(--series-1)'},{id:'owner',label:'AI system owner',color:'var(--series-4)'},{id:'audit',label:'Internal audit',color:'var(--series-3)'}]);
+Course.quiz(document.getElementById('check'), [
+ {q:'What is usually the best first step in building an AI governance programme?', opts:['Buy an AI monitoring tool','Build an inventory of the AI systems in use and development','Ban all generative AI'], a:1, why:'You cannot assess or control AI you do not know about. The inventory comes first.'},
+ {q:'Which framework can an organisation be formally certified against?', opts:['NIST AI RMF','ISO/IEC 42001','OECD AI Principles'], a:1, why:'ISO/IEC 42001 is a management system standard with accredited third-party certification. The others are voluntary frameworks.'},
+ {q:'In the NIST AI RMF, which function covers testing a model for bias and robustness?', opts:['Govern','Map','Measure'], a:2, why:'MEASURE assesses and tracks risks using tests and metrics.'}
+], {name:'c4'});
+</script>
+</body></html>

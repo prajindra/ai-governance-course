@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="A free, self-paced interactive course on AI governance built on international standards.">
+<title>Lesson 3: AI Governance and Regulation</title>
+<link rel="preconnect" href="https://api.fontshare.com"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://api.fontshare.com/v2/css?f[]=general-sans@400,500,600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600&family=Geist+Mono:wght@400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css"></head>
+<body>
+<header class="top"><div class="wrap"><div class="crumb"><a href="index.html">AI Governance and Regulation</a> <span class="muted">/</span> Lesson 3</div><div class="progressbar" aria-label="Course progress"><span></span></div><span data-pct class="muted"></span></div></header>
+<main><div class="wrap">
+<h1>Risk-based regulation worldwide</h1>
+<p class="meta">Lesson 3 of 4, about 50 minutes. New term? See the <a href="glossary.html">glossary</a>.</p>
+<p><span id="path-badge" class="pill"></span></p>
+<div class="callout tip" id="review-box" style="display:none"><strong>Quick review path.</strong> Use the risk classifier and the human-oversight calculator, then do the scenario sorter.</div>
+
+<h2>The hook</h2>
+<div class="card"><p>Your company sells an AI tool that screens job applicants, and customers in five countries want it. Each country's rules are worded differently, yet nearly all of them ask the same question first: <strong>how much harm could this AI do to people?</strong> That idea, risk-based regulation, is the most important concept in AI law worldwide.</p></div>
+
+<h2>The risk-based approach</h2>
+<p>The higher the risk to people's health, safety or rights, the stricter the rules. The four-tier model below was made famous by the EU AI Act, the most detailed AI law so far, and similar thinking appears in laws and frameworks around the world. Click each tier.</p>
+<div class="grid g2">
+  <div class="pyramid" id="pyramid">
+    <div class="tier" data-t="u" tabindex="0" style="width:40%;background:var(--t-unacc)">Unacceptable risk<br><small>Banned</small></div>
+    <div class="tier" data-t="h" tabindex="0" style="width:60%;background:var(--t-high)">High risk<br><small>Strict safeguards</small></div>
+    <div class="tier" data-t="l" tabindex="0" style="width:80%;background:var(--t-lim);color:var(--color-ink)">Limited risk<br><small>Transparency</small></div>
+    <div class="tier" data-t="m" tabindex="0" style="width:100%;background:var(--t-min)">Minimal risk<br><small>Good practice</small></div>
+  </div>
+  <div class="card" id="tier-detail" style="margin:0"><p class="muted">Select a tier.</p></div>
+</div>
+
+<h2>Tool: classify an AI system</h2>
+<p>Answer the questions to find a system's likely risk level. Try it with the hiring tool from the hook, then with an AI from your own work.</p>
+<div class="card" id="wizard"></div>
+
+<h2>Tool: how much human oversight?</h2>
+<p>A widely used way to decide, first set out in Singapore's Model AI Governance Framework and now common in AI risk management, is to weigh the <strong>probability</strong> and <strong>severity</strong> of harm. Move the sliders.</p>
+<div class="card">
+  <div class="grid g2">
+    <div>
+      <label><strong>Severity of harm</strong> if the AI gets it wrong: <span id="sv-l"></span></label>
+      <input type="range" min="1" max="5" value="2" id="sv">
+      <label><strong>Probability of harm</strong>: <span id="pr-l"></span></label>
+      <input type="range" min="1" max="5" value="2" id="pr">
+      <p class="muted" style="font-size:.9rem">Try these examples:</p>
+      <div class="choice-row" id="presets"></div>
+    </div>
+    <div><svg viewBox="0 0 260 260" width="100%" id="matrix" role="img" aria-label="Probability and severity matrix"></svg></div>
+  </div>
+  <div id="ho-result" class="result" style="margin-top:12px"></div>
+</div>
+
+<h2>Transparency: a near-universal rule</h2>
+<p>Whatever their overall approach, most AI laws and frameworks now share three transparency expectations:</p>
+<div class="grid g3">
+  <div class="card" style="margin:0"><h3 style="margin-top:0">Disclose AI interactions</h3><p>Tell people when they are talking to a chatbot or AI agent, not a human.</p></div>
+  <div class="card" style="margin:0"><h3 style="margin-top:0">Label AI content</h3><p>Mark AI-generated images, audio, video and text, and disclose deepfakes. China, the EU and South Korea already require forms of labelling.</p></div>
+  <div class="card" style="margin:0"><h3 style="margin-top:0">Explain decisions</h3><p>Tell people when AI significantly affects a decision about them, and offer a route to human review.</p></div>
+</div>
+
+<h2>How countries turn principles into law</h2>
+<p>Countries share the principles from Lesson 2 but enforce them in different ways. Click each approach for examples. These are snapshots as of December 2026; laws change quickly, so always check the current position.</p>
+<div class="grid g3" id="approaches"></div>
+<div class="card" id="ap-d"><p class="muted">Select an approach.</p></div>
+
+<h2>Worked example: the EU AI Act in numbers</h2>
+<p>Because it applies to any company whose AI is used in the EU, wherever that company is based, the EU AI Act affects organisations worldwide. Key facts:</p>
+<div class="grid g4">
+  <div class="card" style="margin:0"><div class="pill">In force</div><h3 style="margin:.3em 0">Aug 2024</h3><p class="muted" style="margin:0">Applies in stages</p></div>
+  <div class="card" style="margin:0"><div class="pill">Bans apply</div><h3 style="margin:.3em 0">Feb 2025</h3><p class="muted" style="margin:0">Prohibited practices</p></div>
+  <div class="card" style="margin:0"><div class="pill">High-risk rules</div><h3 style="margin:.3em 0">Dec 2027</h3><p class="muted" style="margin:0">Aug 2028 for AI in regulated products</p></div>
+  <div class="card" style="margin:0"><div class="pill">Top fine</div><h3 style="margin:.3em 0">€35m or 7%</h3><p class="muted" style="margin:0">Of global annual turnover</p></div>
+</div>
+<p class="muted" style="font-size:.9rem">High-risk dates reflect the EU's 2026 Digital Omnibus amendments (Regulation (EU) 2026/1744).</p>
+
+<div data-role="governance" class="callout role"><strong>For governance, risk and compliance:</strong> classify every system once using a single internal risk scale, then map that scale to each jurisdiction's categories. It is far easier than running separate classifications per country.</div>
+<div data-role="technical" class="callout role"><strong>For technical and product roles:</strong> high-risk requirements everywhere translate into engineering work: data documentation, model cards, evaluation reports, logging, and override and stop functions. Build them in from the start.</div>
+<div data-role="leader" class="callout role"><strong>For leaders:</strong> risk classification decides cost and time to market. A high-risk product can need months of assessment work, so classify early in product planning.</div>
+
+<h2>Key facts to remember</h2>
+<p>The facts the quizzes and the final assessment draw on, in one place. Some of it also appears inside the tools above.</p>
+<div class="card" style="overflow-x:auto"><table>
+<tr><th>Topic</th><th>What to remember</th></tr>
+<tr><td><strong>Four risk tiers</strong></td><td>Unacceptable (banned), high risk (strict duties), limited risk (transparency) and minimal risk (good practice only).</td></tr>
+<tr><td><strong>Banned practices</strong></td><td>Harmful manipulation, exploiting vulnerable groups, social scoring, predicting crime from profiling alone, untargeted scraping of faces, emotion recognition at work or in schools (except for medical or safety reasons), and inferring sensitive traits from biometrics.</td></tr>
+<tr><td><strong>High-risk areas</strong></td><td>Biometrics, critical infrastructure, education (such as admissions and exams), employment, credit, insurance, essential public services, law enforcement, migration and justice. Safeguards: impact assessment, bias testing, documentation, logging and human oversight.</td></tr>
+<tr><td><strong>Transparency</strong></td><td>Tell people when they are talking to AI, label AI-generated content and disclose deepfakes. Most AI laws and frameworks now expect this.</td></tr>
+<tr><td><strong>Human oversight</strong></td><td>Match it to the probability and severity of harm. In the loop: a human approves each decision. Over the loop: a human monitors and can step in. Out of the loop: low-impact decisions, with monitoring over time.</td></tr>
+<tr><td><strong>Three country approaches</strong></td><td>Comprehensive AI law (one law across sectors); targeted rules (separate rules for specific technologies); principles and sector regulators (no single AI law, existing regulators apply shared principles).</td></tr>
+<tr><td><strong>Reach across borders</strong></td><td>Laws such as the EU AI Act apply to companies outside the region when their AI is used there.</td></tr>
+</table></div>
+
+<h2>Activity: sort the scenarios by risk</h2>
+<div id="sorter"></div>
+
+<h2>Check your understanding</h2>
+<div id="check"></div>
+
+<h2>Key takeaways</h2>
+<div class="card"><ul class="takeaways">
+  <li>Risk-based regulation scales the rules to the potential harm: banned, high-risk, transparency-only and minimal risk.</li>
+  <li>AI used in hiring, credit, education, essential services, law enforcement and critical infrastructure is commonly treated as high risk.</li>
+  <li>Human oversight should match the probability and severity of harm: in the loop, over the loop or out of the loop.</li>
+  <li>Disclosing AI interactions and labelling AI content are becoming universal expectations.</li>
+  <li>Countries use comprehensive laws, targeted rules or principles and sector regulators, but the underlying principles are shared.</li>
+</ul></div>
+<h3>Further reading</h3>
+<ul>
+  <li><a href="https://oecd.ai/en/dashboards/overview" target="_blank" rel="noopener">OECD.AI Policy Observatory: national AI policies</a></li>
+  <li><a href="https://eur-lex.europa.eu/eli/reg/2024/1689/oj" target="_blank" rel="noopener">EU AI Act (official text)</a></li>
+  <li><a href="https://www.pdpc.gov.sg/help-and-resources/2020/01/model-ai-governance-framework" target="_blank" rel="noopener">Model AI Governance Framework (probability and severity matrix)</a></li>
+</ul>
+<p class="noprint"><button class="btn" id="complete">Mark lesson complete</button></p>
+<div class="lesson-nav noprint" id="lesson-nav"></div>
+</div></main>
+<footer><div class="wrap"><p>AI Governance and Regulation, a self-paced course by Prajindra. Content current as of December 2026. Licensed CC BY 4.0. Educational material, not legal advice.</p></div></footer>
+<script src="assets/js/core.js"></script><script src="assets/js/course.js"></script>
+<script>
+Course.init(COURSE); Course.lessonFooter('l3');
+if(Course.s.path.l3==='review') document.getElementById('review-box').style.display='block';
+const T = {
+ u:'<h3 style="margin-top:0;color:var(--t-unacc)">Unacceptable risk: banned</h3><p>Uses seen as incompatible with human rights. Examples banned under the EU AI Act:</p><ul><li>Manipulative or deceptive techniques that cause significant harm</li><li>Exploiting vulnerable people</li><li>Social scoring that leads to unjustified detrimental treatment</li><li>Predicting crime from profiling alone</li><li>Untargeted scraping of facial images</li><li>Emotion recognition at work or in schools</li><li>Inferring sensitive traits such as religion or sexual orientation from biometrics</li><li>Generating child sexual abuse material or non-consensual intimate images</li></ul>',
+ h:'<h3 style="margin-top:0;color:var(--t-high)">High risk: strict safeguards</h3><p>AI that can significantly affect people\'s safety, livelihoods or rights. Areas commonly treated as high risk: biometrics; critical infrastructure; education; employment; access to credit, insurance and public services; law enforcement; migration; justice; and safety components of products such as medical devices.</p><p>Typical safeguards: risk management, quality data, documentation, logging, transparency, human oversight, accuracy and cybersecurity, plus an assessment before launch.</p>',
+ l:'<h3 style="margin-top:0;color:var(--risk-lim-ink)">Limited risk: transparency</h3><p>AI that is fine to use as long as people know about it: chatbots, AI-generated content and deepfakes, emotion recognition outside banned settings. The main duty is to disclose and label.</p>',
+ m:'<h3 style="margin-top:0;color:var(--t-min)">Minimal risk: good practice</h3><p>Most AI in use today: spam filters, product recommendations, inventory forecasting. No special legal duties in most places, but the principles from Lesson 1 still apply, and staff should be AI-literate.</p>'
+};
+document.querySelectorAll('.tier').forEach(t=>{ const sel = ()=>{ document.querySelectorAll('.tier').forEach(x=>x.classList.remove('sel')); t.classList.add('sel'); document.getElementById('tier-detail').innerHTML = T[t.dataset.t]; }; t.addEventListener('click', sel); t.addEventListener('keydown', e=>{ if(e.key==='Enter') sel(); }); });
+/* Classifier */
+const W = document.getElementById('wizard');
+const RES = {
+ none:['var(--color-muted)','Probably not an AI system','Most definitions (OECD, ISO/IEC 22989, the EU AI Act) describe an AI system as a machine-based system that infers from inputs how to produce outputs such as predictions, content, recommendations or decisions. Simple rule-based software written entirely by people is usually outside AI-specific rules.'],
+ u:['var(--t-unacc)','Unacceptable risk: likely banned','Uses like this are prohibited under the EU AI Act and conflict with the OECD and UNESCO principles. Do not build or deploy it.'],
+ h1:['var(--t-high)','High risk: safety component of a regulated product','Expect product-safety style assessment on top of AI-specific safeguards: risk management, testing, documentation and human oversight.'],
+ h3:['var(--t-high)','High risk: sensitive use','Apply the full set of safeguards: risk and impact assessment (ISO/IEC 42005), quality data and bias testing, documentation, logging, human oversight, accuracy and security, plus a review before launch.'],
+ ex:['var(--t-lim)','Possibly lower risk: narrow supporting task','A system in a sensitive area that only performs a narrow procedural or preparatory task, without materially influencing decisions about people, may fall outside the high-risk category under some laws, such as the EU AI Act. Document your reasoning. This never applies if the system profiles people.'],
+ l:['var(--t-lim)','Limited risk: transparency','Tell people they are interacting with AI and label AI-generated or manipulated content.'],
+ m:['var(--t-min)','Minimal risk','No special legal duties in most places. Follow good practice and keep it in your AI inventory.']
+};
+const STEPS = {
+ s1:{q:'Does the system use machine learning or other techniques to infer outputs (predictions, content, recommendations or decisions) from its inputs?', o:[['Yes','s2'],['No, fixed rules only','none']]},
+ s2:{q:'Does it do any of the following: manipulate people harmfully, exploit vulnerable groups, social scoring, predict crime from profiling alone, scrape faces untargeted, recognise emotions at work or school, infer sensitive traits from biometrics, or generate child abuse or non-consensual intimate imagery?', o:[['Yes, one of these','u'],['None of these','s3']]},
+ s3:{q:'Is it a safety component of (or itself) a regulated product, such as a medical device, machine, toy, lift or vehicle?', o:[['Yes','h1'],['No','s4']]},
+ s4:{q:'Is it used in one of these areas: biometrics, critical infrastructure, education, employment or managing workers, access to credit, insurance or public services, law enforcement, migration, or justice and elections?', o:[['Yes','s5'],['No','s6']]},
+ s5:{q:'Does it profile people, or materially influence decisions about them? (Answer "No" only if it performs a narrow procedural or preparatory task, or improves work a human has already done.)', o:[['Yes, it profiles or decides','h3'],['No, narrow support only','ex']]},
+ s6:{q:'Does it interact directly with people (like a chatbot), or generate or manipulate images, audio, video or text?', o:[['Yes','l'],['No','m']]}
+};
+function step(id, trail){
+  W.innerHTML = '';
+  if(RES[id]){
+    const r = RES[id]; const box = document.createElement('div'); box.className = 'result'; box.style.background = r[0]; if(r[0].includes('t-lim')) box.style.color = 'var(--color-ink)';
+    box.innerHTML = '<div style="font-size:1.2rem"></div><p style="font-weight:400;margin:.4em 0 0"></p>'; box.querySelector('div').textContent = r[1]; box.querySelector('p').textContent = r[2]; W.appendChild(box);
+    const again = document.createElement('button'); again.className = 'btn ghost'; again.style.marginTop = '12px'; again.textContent = 'Classify another system'; again.onclick = ()=>step('s1', []); W.appendChild(again);
+    const note = document.createElement('p'); note.className = 'muted'; note.style.fontSize = '.85rem'; note.textContent = 'This tool is a learning aid based on the EU AI Act model. Real classification depends on the laws where the system is used.'; W.appendChild(note);
+    return;
+  }
+  const crumb = document.createElement('p'); crumb.className = 'muted'; crumb.style.fontSize = '.85rem'; crumb.textContent = 'Question ' + (trail.length+1); W.appendChild(crumb);
+  const q = document.createElement('p'); q.style.fontWeight = '500'; q.textContent = STEPS[id].q; W.appendChild(q);
+  const row = document.createElement('div'); row.className = 'choice-row';
+  STEPS[id].o.forEach(([t, nxt])=>{ const b = document.createElement('button'); b.className = 'btn ghost'; b.textContent = t; b.onclick = ()=>step(nxt, trail.concat(id)); row.appendChild(b); });
+  W.appendChild(row);
+  if(trail.length){ const back = document.createElement('button'); back.className = 'btn small ghost'; back.style.marginTop = '12px'; back.textContent = 'Back'; back.onclick = ()=>step(trail[trail.length-1], trail.slice(0,-1)); W.appendChild(back); }
+}
+step('s1', []);
+/* Oversight calculator */
+const sv = document.getElementById('sv'), pr = document.getElementById('pr');
+const LV = ['','Very low','Low','Medium','High','Very high'];
+const HO = {
+ in:['var(--t-unacc)','Human-in-the-loop','A human must review and approve each decision before it takes effect. The AI only recommends. Example: an AI that suggests a medical diagnosis.'],
+ over:['var(--t-lim)','Human-over-the-loop','The AI acts on its own, but a human monitors it and can step in, adjust it or take over. Example: a route planner that a driver can override.'],
+ out:['var(--t-min)','Human-out-of-the-loop','The AI decides without human involvement, because errors are unlikely and low-impact. Keep monitoring it over time. Example: product recommendations in an online shop.']
+};
+const lvl = (s,p)=>{ const sc = s*0.6 + p*0.4; return (s>=4 && p>=3) || sc>=4 ? 'in' : (s<=2 && p<=2) || sc<=2 ? 'out' : 'over'; };
+function hoCalc(){
+  const s = +sv.value, p = +pr.value; document.getElementById('sv-l').textContent = LV[s]; document.getElementById('pr-l').textContent = LV[p];
+  const k = lvl(s,p), r = HO[k], box = document.getElementById('ho-result'); box.style.background = r[0]; box.style.color = k==='over' ? 'var(--color-ink)' : 'var(--color-plate)';
+  box.innerHTML = '<div style="font-size:1.15rem"></div><p style="font-weight:400;margin:.3em 0 0"></p>'; box.querySelector('div').textContent = 'Suggested: ' + r[1]; box.querySelector('p').textContent = r[2];
+  let h = '';
+  for(let i=1;i<=5;i++) for(let j=1;j<=5;j++){ const col = {in:'var(--risk-unacc-soft)',over:'var(--risk-lim-soft)',out:'var(--risk-min-soft)'}[lvl(j,i)];
+    h += '<rect x="'+(30+(j-1)*45)+'" y="'+(10+(5-i)*45)+'" width="43" height="43" rx="5" fill="'+col+'" '+(i===p&&j===s?'stroke="var(--color-ink)" stroke-width="4"':'')+'/>'; }
+  h += '<text x="142" y="252" font-size="12" text-anchor="middle" fill="var(--color-muted)">Severity →</text><text x="12" y="125" font-size="12" text-anchor="middle" fill="var(--color-muted)" transform="rotate(-90 12 125)">Probability →</text>';
+  document.getElementById('matrix').innerHTML = h;
+}
+sv.addEventListener('input', hoCalc); pr.addEventListener('input', hoCalc);
+[['Shop recommendations',1,2],['Route planner',3,2],['Medical diagnosis',5,3],['Agent moving money',4,2]].forEach(([t,s,p])=>{ const b = document.createElement('button'); b.className = 'btn ghost small'; b.textContent = t; b.onclick = ()=>{ sv.value = s; pr.value = p; hoCalc(); }; document.getElementById('presets').appendChild(b); });
+hoCalc();
+/* Approaches */
+const AP = [
+ ['Approach 1','Comprehensive AI laws','One law covering AI across sectors, usually risk-based.',[['European Union','The AI Act (2024): bans, high-risk duties, transparency, and rules for general-purpose AI models. Reaches non-EU companies whose AI is used in the EU.'],['South Korea','The AI Basic Act, in force since January 2026: duties for "high-impact" AI and generative AI, including notice and labelling, plus support for the AI industry.']]],
+ ['Approach 2','Targeted rules','Specific rules for specific AI technologies or uses.',[['China','A series of rules: algorithmic recommendations (2022), deep synthesis or deepfakes (2023), generative AI services (2023), and mandatory labelling of AI-generated content (2025).'],['Many countries','Specific rules for uses such as facial recognition, deepfakes in elections, or automated decisions in data protection law.']]],
+ ['Approach 3','Principles and sector regulators','No single AI law; existing regulators apply shared principles in their sectors, often with voluntary frameworks.',[['United Kingdom','Five cross-sector principles applied by existing regulators such as those for data, finance and competition.'],['Singapore','Voluntary model governance frameworks, including for generative and agentic AI, and the AI Verify testing toolkit.'],['Japan','An AI Promotion Act (2025) focused on promoting AI and coordinating policy, backed by business guidelines.'],['United States','No comprehensive federal AI law; federal agencies use existing laws, NIST provides frameworks, and several states have their own AI laws.']]]
+];
+const apw = document.getElementById('approaches');
+AP.forEach(a=>{ const c = document.createElement('div'); c.className = 'card'; c.style.margin = 0; c.style.cursor = 'pointer'; c.tabIndex = 0;
+  c.innerHTML = '<span class="code"></span><strong style="display:block;font-size:var(--text-lg)"></strong><p class="muted" style="margin:.3em 0 0;font-size:.9rem"></p>'; c.querySelector('.code').textContent = a[0]; c.querySelector('strong').textContent = a[1]; c.querySelector('p').textContent = a[2];
+  const sel = ()=>{ apw.querySelectorAll('.card').forEach(x=>x.style.outline=''); c.style.outline = '3px solid var(--brand)'; const d = document.getElementById('ap-d'); d.innerHTML = '<h3 style="margin-top:0"></h3><table></table>'; d.querySelector('h3').textContent = a[1] + ': examples';
+    a[3].forEach(([k,v])=>{ const tr = document.createElement('tr'); const t1 = document.createElement('td'); t1.innerHTML = '<strong></strong>'; t1.querySelector('strong').textContent = k; const t2 = document.createElement('td'); t2.textContent = v; tr.appendChild(t1); tr.appendChild(t2); d.querySelector('table').appendChild(tr); }); };
+  c.addEventListener('click', sel); c.addEventListener('keydown', e=>{ if(e.key==='Enter') sel(); }); apw.appendChild(c); });
+Course.sorter(document.getElementById('sorter'), [
+ {t:'Spam filter for company email', bin:'m', why:'Ordinary, low-impact AI.'},
+ {t:'AI that ranks job applicants', bin:'h', why:'Employment decisions are a classic high-risk area.'},
+ {t:'Customer-service chatbot', bin:'l', why:'Users must be told they are talking to an AI.'},
+ {t:'App that scores citizens\' trustworthiness for public services', bin:'u', why:'Social scoring leading to detrimental treatment is banned under risk-based laws.'},
+ {t:'AI credit scoring for personal loans', bin:'h', why:'Access to credit significantly affects people\'s lives.'},
+ {t:'Webcam tool that detects employees\' emotions', bin:'u', why:'Emotion recognition in the workplace is banned under the EU AI Act, except for medical or safety reasons.'},
+ {t:'AI video generator for marketing', bin:'l', why:'AI-generated content must be labelled, and deepfakes disclosed.'},
+ {t:'Product recommendations in an online shop', bin:'m', why:'Low-risk personalisation.'}
+], [{id:'u',label:'Banned',color:'var(--t-unacc)'},{id:'h',label:'High risk',color:'var(--t-high)'},{id:'l',label:'Limited risk',color:'var(--risk-lim-ink)'},{id:'m',label:'Minimal risk',color:'var(--t-min)'}]);
+Course.quiz(document.getElementById('check'), [
+ {q:'A start-up outside Europe sells an AI exam-proctoring tool to universities in France. Does the EU AI Act matter to it?', opts:['No, the Act only applies to EU companies','Yes, the Act applies to AI placed on the EU market or used in the EU, wherever the provider is based','Only if the start-up opens an office in the EU'], a:1, why:'Risk-based laws like the EU AI Act reach foreign providers whose AI is used in their market.'},
+ {q:'An AI tool auto-approves refunds under $20; errors are rare and cheap to fix. What oversight fits?', opts:['Human-in-the-loop for every refund','Human-out-of-the-loop, with periodic monitoring','Stop using AI'], a:1, why:'Low probability and low severity of harm support human-out-of-the-loop, with monitoring over time.'},
+ {q:'Which approach best describes a country with no single AI law, where existing regulators apply shared AI principles in their own sectors?', opts:['Comprehensive AI law','Targeted rules','Principles and sector regulators'], a:2, why:'This is the principles and sector-regulator model, used for example by the United Kingdom.'}
+], {name:'c3'});
+</script>
+</body></html>

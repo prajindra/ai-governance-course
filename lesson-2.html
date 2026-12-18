@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="A free, self-paced interactive course on AI governance built on international standards.">
+<title>Lesson 2: AI Governance and Regulation</title>
+<link rel="preconnect" href="https://api.fontshare.com"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://api.fontshare.com/v2/css?f[]=general-sans@400,500,600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600&family=Geist+Mono:wght@400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css"></head>
+<body>
+<header class="top"><div class="wrap"><div class="crumb"><a href="index.html">AI Governance and Regulation</a> <span class="muted">/</span> Lesson 2</div><div class="progressbar" aria-label="Course progress"><span></span></div><span data-pct class="muted"></span></div></header>
+<main><div class="wrap">
+<h1>The global standards landscape</h1>
+<p class="meta">Lesson 2 of 4, about 45 minutes. New term? See the <a href="glossary.html">glossary</a>.</p>
+<p><span id="path-badge" class="pill"></span></p>
+<div class="callout tip" id="review-box" style="display:none"><strong>Quick review path.</strong> Try the standards finder and the matching activity. If you score well, move on.</div>
+
+<h2>The hook</h2>
+<div class="card"><p>A start-up in Nairobi, a bank in São Paulo and a hospital in Manila all want to use AI responsibly. Their countries' laws differ, but all three can follow the same international standards, and their customers and partners will recognise them. This lesson is your map of those standards.</p></div>
+
+<h2>Timeline: how the global consensus formed</h2>
+<p>Click each milestone.</p>
+<div class="panel"><div class="timeline" id="tl"></div><div class="tl-detail callout" id="tl-d">Select a milestone.</div></div>
+
+<h2>Explore the frameworks</h2>
+<p>Filter by type, then click a framework for the details.</p>
+<div class="panel">
+  <div class="choice-row" id="filters" style="margin:0 0 14px"></div>
+  <div class="grid g3" id="fw"></div>
+</div>
+<div class="card" id="fw-d"><p class="muted">Select a framework.</p></div>
+
+<h2>Tool: which standard do I need?</h2>
+<p>Pick what you are trying to do.</p>
+<div class="card">
+  <div class="choice-row" id="goals"></div>
+  <div id="goal-r" style="margin-top:14px"></div>
+</div>
+
+<h2>At a glance</h2>
+<div class="card" style="overflow-x:auto"><table>
+  <tr><th>Framework</th><th>From</th><th>Binding?</th><th>Certifiable?</th><th>Best for</th></tr>
+  <tr><td>OECD AI Principles</td><td>OECD and partner countries</td><td>No</td><td>No</td><td>Values and policy</td></tr>
+  <tr><td>UNESCO Recommendation</td><td>All UNESCO member states</td><td>No</td><td>No</td><td>Ethics, human rights, impact</td></tr>
+  <tr><td>Council of Europe Convention</td><td>Signatory states</td><td>Yes, for states that ratify</td><td>No</td><td>Human rights, democracy, rule of law</td></tr>
+  <tr><td>NIST AI RMF</td><td>US standards institute, used worldwide</td><td>No</td><td>No</td><td>Practical risk management</td></tr>
+  <tr><td>ISO/IEC 42001</td><td>ISO and IEC</td><td>No (voluntary)</td><td>Yes</td><td>Proving governance to others</td></tr>
+  <tr><td>ISO/IEC 23894 and 42005</td><td>ISO and IEC</td><td>No</td><td>No</td><td>Risk and impact assessment methods</td></tr>
+</table></div>
+
+<div data-role="governance" class="callout role"><strong>For governance, risk and compliance:</strong> keep a crosswalk, a table that maps each of your controls to ISO/IEC 42001, NIST AI RMF and the laws in your markets. One control, many requirements satisfied.</div>
+<div data-role="technical" class="callout role"><strong>For technical and product roles:</strong> NIST's Generative AI Profile (NIST AI 600-1) lists concrete risks such as confabulation, data leakage and harmful content, with suggested actions. It is a great checklist for LLM projects.</div>
+<div data-role="leader" class="callout role"><strong>For leaders:</strong> ISO/IEC 42001 certification is becoming a procurement requirement, much as ISO 27001 did for information security. It is worth knowing whether your key suppliers have it. Getting certified needs a working management system and an external audit, so it usually takes months to prepare. For a quick start, begin with NIST AI RMF.</div>
+
+<h2>Key facts to remember</h2>
+<p>The facts the quizzes and the final assessment draw on, in one place. Some of it also appears inside the tools above.</p>
+<div class="card" style="overflow-x:auto"><table>
+<tr><th>Topic</th><th>What to remember</th></tr>
+<tr><td><strong>OECD AI Principles (2019, updated 2024)</strong></td><td>Five values-based principles, including fairness, transparency, safety and accountability. Voluntary.</td></tr>
+<tr><td><strong>UNESCO Recommendation (2021)</strong></td><td>Adopted by all 193 UNESCO member states, so it is the most widely agreed set of AI values. Voluntary.</td></tr>
+<tr><td><strong>Council of Europe Framework Convention (2024, CETS 225)</strong></td><td>The first legally binding international AI treaty. It binds the states that ratify it. The OECD, UNESCO and G7 instruments are voluntary.</td></tr>
+<tr><td><strong>G7 Hiroshima Code of Conduct (2023)</strong></td><td>Voluntary guiding principles and code of conduct for organisations building advanced AI.</td></tr>
+<tr><td><strong>NIST AI RMF (2023)</strong></td><td>Free and practical. Four functions: Govern, Map, Measure and Manage. Comes with a Playbook of suggested actions and a Generative AI Profile (NIST AI 600-1). A good place to start quickly.</td></tr>
+<tr><td><strong>ISO/IEC 42001 (2023)</strong></td><td>The certifiable AI management system standard. Certification needs a working management system and an external audit, so it usually takes months to prepare.</td></tr>
+<tr><td><strong>ISO/IEC 22989, 23894, 42005</strong></td><td>Shared AI vocabulary; AI risk management; AI system impact assessment (assessing effects on people).</td></tr>
+</table></div>
+
+<h2>Activity: match the description</h2>
+<div id="sorter"></div>
+
+<h2>Check your understanding</h2>
+<div id="check"></div>
+
+<h2>Key takeaways</h2>
+<div class="card"><ul class="takeaways">
+  <li>The OECD AI Principles and the UNESCO Recommendation are the global baseline of shared values for trustworthy AI.</li>
+  <li>The Council of Europe Framework Convention (2024) is the first legally binding international treaty on AI.</li>
+  <li>NIST AI RMF (Govern, Map, Measure, Manage) is a free, practical risk framework used worldwide.</li>
+  <li>ISO/IEC 42001 is the certifiable AI management system standard, supported by ISO/IEC 22989, 23894 and 42005.</li>
+  <li>Use principles for policy, management standards for your programme, and technical standards for evidence.</li>
+</ul></div>
+<h3>Further reading</h3>
+<ul>
+  <li><a href="https://oecd.ai/en/ai-principles" target="_blank" rel="noopener">OECD AI Principles</a></li>
+  <li><a href="https://www.unesco.org/en/artificial-intelligence/recommendation-ethics" target="_blank" rel="noopener">UNESCO Recommendation on the Ethics of AI</a></li>
+  <li><a href="https://www.coe.int/en/web/artificial-intelligence/the-framework-convention-on-artificial-intelligence" target="_blank" rel="noopener">Council of Europe Framework Convention on AI</a></li>
+  <li><a href="https://www.nist.gov/itl/ai-risk-management-framework" target="_blank" rel="noopener">NIST AI Risk Management Framework</a></li>
+  <li><a href="https://www.iso.org/standard/42001" target="_blank" rel="noopener">ISO/IEC 42001</a> and <a href="https://www.iso.org/standard/42005" target="_blank" rel="noopener">ISO/IEC 42005</a></li>
+</ul>
+<p class="noprint"><button class="btn" id="complete">Mark lesson complete</button></p>
+<div class="lesson-nav noprint" id="lesson-nav"></div>
+</div></main>
+<footer><div class="wrap"><p>AI Governance and Regulation, a self-paced course by Prajindra. Content current as of December 2026. Licensed CC BY 4.0. Educational material, not legal advice.</p></div></footer>
+<script src="assets/js/core.js"></script><script src="assets/js/course.js"></script>
+<script>
+Course.init(COURSE); Course.lessonFooter('l2');
+if(Course.s.path.l2==='review') document.getElementById('review-box').style.display='block';
+const TL = [
+ ['May 2019','OECD AI Principles','The first intergovernmental standard on AI: five values-based principles and five recommendations for governments. Updated in May 2024 to address generative AI.'],
+ ['Nov 2021','UNESCO Recommendation','Adopted by all 193 UNESCO member states: the first global standard on AI ethics, with a strong focus on human rights, inclusion and the environment.'],
+ ['2022','ISO/IEC 22989','An international standard for AI concepts and terminology, so everyone means the same thing by "AI system", "training data" or "bias".'],
+ ['Jan 2023','NIST AI RMF 1.0','The US National Institute of Standards and Technology publishes its voluntary AI Risk Management Framework, soon used worldwide. A Generative AI Profile follows in July 2024.'],
+ ['Feb 2023','ISO/IEC 23894','Guidance on AI risk management, built on the general ISO 31000 risk standard.'],
+ ['Oct 2023','G7 Hiroshima Code','The G7 agrees guiding principles and a code of conduct for organisations developing advanced AI systems.'],
+ ['Dec 2023','ISO/IEC 42001','The first certifiable AI management system standard is published.'],
+ ['Mar 2024','UN General Assembly','The UN adopts its first resolution on AI, on promoting safe, secure and trustworthy AI for sustainable development.'],
+ ['Sep 2024','Council of Europe treaty','The Framework Convention on AI and Human Rights, Democracy and the Rule of Law opens for signature: the first legally binding international AI treaty. First signatories include the EU, the UK and the US.'],
+ ['2025','ISO/IEC 42005','A standard for AI system impact assessment: how to assess an AI system\'s effects on people and society.']
+];
+const tl = document.getElementById('tl'), det = document.getElementById('tl-d');
+TL.forEach(m=>{ const d = document.createElement('div'); d.className = 'tl-item past'; d.tabIndex = 0;
+  d.innerHTML = '<div class="tl-dot"></div><div class="tl-date"></div><div class="tl-label"></div>'; d.querySelector('.tl-date').textContent = m[0]; d.querySelector('.tl-label').textContent = m[1];
+  const sel = ()=>{ tl.querySelectorAll('.tl-item').forEach(x=>x.classList.remove('sel')); d.classList.add('sel'); det.textContent = ''; const s = document.createElement('strong'); s.textContent = m[0] + ': ' + m[1] + '. '; det.appendChild(s); det.append(m[2]); };
+  d.addEventListener('click', sel); d.addEventListener('keydown', e=>{ if(e.key==='Enter') sel(); }); tl.appendChild(d); });
+const FW = [
+ {n:'OECD AI Principles', t:['voluntary','principles'], i:'OECD 2019', d:'Five values-based principles: inclusive growth, sustainable development and well-being; human rights and democratic values, including fairness and privacy; transparency and explainability; robustness, security and safety; and accountability. Adhered to by OECD members and many partner countries, and the basis of the G20 AI Principles.', u:'Writing an AI policy or explaining your values to stakeholders.'},
+ {n:'UNESCO Recommendation on the Ethics of AI', t:['voluntary','principles'], i:'UNESCO 2021', d:'Four core values (human rights and dignity; peaceful, just and interconnected societies; diversity and inclusion; and environmental flourishing) and ten principles, plus policy areas such as gender, education and the environment. UNESCO also offers an Ethical Impact Assessment tool.', u:'Public-sector AI, human-rights impact and inclusion.'},
+ {n:'Council of Europe Framework Convention', t:['binding'], i:'CETS 225', d:'The first legally binding international AI treaty (2024). States that ratify it must ensure AI activities respect human rights, democracy and the rule of law, with risk and impact assessment, transparency, oversight and remedies. Open to countries beyond Europe.', u:'Understanding where national laws are heading, especially for the public sector.'},
+ {n:'G7 Hiroshima Process Code of Conduct', t:['voluntary','principles'], i:'G7 2023', d:'Eleven actions for organisations developing advanced AI, such as risk evaluation before deployment, transparency reports, content authentication and incident reporting. The OECD runs a voluntary reporting framework for it.', u:'Organisations building or fine-tuning advanced generative AI.'},
+ {n:'NIST AI Risk Management Framework', t:['voluntary','management'], i:'NIST AI 100-1', d:'A free, practical framework organised into four functions: Govern, Map, Measure and Manage, with a companion Playbook of suggested actions and a Generative AI Profile (NIST AI 600-1).', u:'Building a hands-on AI risk process quickly.'},
+ {n:'ISO/IEC 42001', t:['voluntary','management','certifiable'], i:'ISO/IEC 42001:2023', d:'The AI management system standard. It sets requirements for policy, roles, risk and impact assessment, controls (Annex A) and continual improvement, using the Plan, Do, Check, Act cycle. Accredited auditors can certify organisations against it.', u:'Proving to clients and regulators that you govern AI well.'},
+ {n:'ISO/IEC 23894', t:['voluntary','technical'], i:'ISO/IEC 23894:2023', d:'Guidance on managing AI-specific risks, applying the ISO 31000 risk process to AI.', u:'Designing your AI risk assessment method.'},
+ {n:'ISO/IEC 42005', t:['voluntary','technical'], i:'ISO/IEC 42005:2025', d:'Guidance on AI system impact assessment: identifying and documenting the effects of an AI system on individuals, groups and society.', u:'Assessing an AI system\'s impact on people before launch.'},
+ {n:'ISO/IEC 22989', t:['voluntary','technical'], i:'ISO/IEC 22989:2022', d:'AI concepts and terminology: shared definitions for AI systems, machine learning, stakeholders and the AI lifecycle.', u:'Making sure everyone uses the same vocabulary.'}
+];
+const F = {all:'All', principles:'Principles', binding:'Binding', management:'Management', certifiable:'Certifiable', technical:'Technical'};
+const fwEl = document.getElementById('fw'), fl = document.getElementById('filters');
+function drawFw(f){ fwEl.innerHTML = ''; FW.filter(x=>f==='all'||x.t.includes(f)).forEach(x=>{ const c = document.createElement('div'); c.className = 'card'; c.style.margin = 0; c.style.cursor = 'pointer'; c.tabIndex = 0;
+  c.innerHTML = '<span class="code"></span><strong style="display:block;font-size:var(--text-lg);line-height:1.25;margin-block:var(--space-xs)"></strong><div class="muted" style="font-size:var(--text-xs)"></div>'; c.querySelector('.code').textContent = x.i; c.querySelector('strong').textContent = x.n; c.querySelector('.muted').textContent = x.t.join(', ');
+  const sel = ()=>{ const b = document.getElementById('fw-d'); b.innerHTML = '<h3 style="margin-top:0"></h3><p></p><p class="callout tip" style="margin:0"><strong>Use it for:</strong> <span></span></p>'; b.querySelector('h3').textContent = x.n + ' (' + x.i + ')'; b.querySelector('p').textContent = x.d; b.querySelector('span').textContent = x.u; b.scrollIntoView({behavior:'smooth',block:'nearest'}); };
+  c.addEventListener('click', sel); c.addEventListener('keydown', e=>{ if(e.key==='Enter') sel(); }); fwEl.appendChild(c); }); }
+Object.entries(F).forEach(([k,v],i)=>{ const b = document.createElement('button'); b.className = 'btn small ' + (i ? 'ghost' : ''); b.textContent = v; b.onclick = ()=>{ fl.querySelectorAll('button').forEach(x=>x.classList.add('ghost')); b.classList.remove('ghost'); drawFw(k); }; fl.appendChild(b); });
+drawFw('all');
+const GO = [
+ ['Set values and policy','OECD AI Principles + UNESCO Recommendation','Start your AI policy from these shared values so it is recognised internationally.'],
+ ['Get certified','ISO/IEC 42001','Implement an AI management system and have it audited by an accredited certification body.'],
+ ['Manage AI risk','NIST AI RMF + ISO/IEC 23894','Use NIST\'s four functions and Playbook for the process, and ISO/IEC 23894 for the risk method.'],
+ ['Assess impact on people','ISO/IEC 42005 + UNESCO Ethical Impact Assessment','Run an impact assessment before launch and when the system changes significantly.'],
+ ['Build advanced AI','G7 Hiroshima Code + NIST Generative AI Profile','Evaluate risks before release, publish transparency information and support content authentication.'],
+ ['Agree common terms','ISO/IEC 22989','Adopt its definitions in your policy and training so everyone speaks the same language.']
+];
+const gw = document.getElementById('goals');
+GO.forEach(g=>{ const b = document.createElement('button'); b.className = 'btn ghost small'; b.textContent = g[0]; b.onclick = ()=>{ gw.querySelectorAll('button').forEach(x=>x.classList.add('ghost')); b.classList.remove('ghost'); const r = document.getElementById('goal-r'); r.innerHTML = '<div class="result" style="background:var(--accent)"><div style="font-size:1.1rem"></div><p style="font-weight:400;margin:.3em 0 0"></p></div>'; r.querySelector('div div').textContent = g[1]; r.querySelector('p').textContent = g[2]; }; gw.appendChild(b); });
+Course.sorter(document.getElementById('sorter'), [
+ {t:'Adopted by all 193 UNESCO member states', bin:'p', why:'The UNESCO Recommendation (2021) is a principles-level instrument.'},
+ {t:'Five values-based principles, updated in 2024', bin:'p', why:'The OECD AI Principles.'},
+ {t:'First legally binding international AI treaty', bin:'l', why:'The Council of Europe Framework Convention (2024).'},
+ {t:'National AI laws, such as South Korea\'s AI Basic Act', bin:'l', why:'Binding national law.'},
+ {t:'Certifiable AI management system', bin:'m', why:'ISO/IEC 42001.'},
+ {t:'Govern, Map, Measure, Manage', bin:'m', why:'The four functions of the NIST AI RMF.'},
+ {t:'Shared AI vocabulary and definitions', bin:'t', why:'ISO/IEC 22989.'},
+ {t:'Method for AI system impact assessment', bin:'t', why:'ISO/IEC 42005.'}
+], [{id:'p',label:'Principles',color:'var(--series-1)'},{id:'l',label:'Laws and treaties',color:'var(--series-3)'},{id:'m',label:'Management standards',color:'var(--series-4)'},{id:'t',label:'Technical standards',color:'var(--series-2)'}]);
+Course.quiz(document.getElementById('check'), [
+ {q:'A client asks for independent proof that your company governs AI responsibly. Which framework can provide a certificate?', opts:['OECD AI Principles','ISO/IEC 42001','NIST AI RMF'], a:1, why:'ISO/IEC 42001 is the certifiable management system standard. The others are voluntary frameworks without certification.'},
+ {q:'What makes the Council of Europe Framework Convention different from the OECD and UNESCO instruments?', opts:['It only covers Europe','It is legally binding on the states that ratify it','It is a technical testing standard'], a:1, why:'It is the first legally binding international treaty on AI, and countries outside Europe can join.'},
+ {q:'Your team is about to launch an AI tool that decides which customers get priority service. Which standard gives guidance on assessing its effects on people?', opts:['ISO/IEC 42005','ISO/IEC 22989','G7 Hiroshima Code'], a:0, why:'ISO/IEC 42005 is the standard for AI system impact assessment.'}
+], {name:'c2'});
+</script>
+</body></html>

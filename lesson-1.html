@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="A free, self-paced interactive course on AI governance built on international standards.">
+<title>Lesson 1: AI Governance and Regulation</title>
+<link rel="preconnect" href="https://api.fontshare.com"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://api.fontshare.com/v2/css?f[]=general-sans@400,500,600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600&family=Geist+Mono:wght@400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css"></head>
+<body>
+<header class="top"><div class="wrap"><div class="crumb"><a href="index.html">AI Governance and Regulation</a> <span class="muted">/</span> Lesson 1</div><div class="progressbar" aria-label="Course progress"><span></span></div><span data-pct class="muted"></span></div></header>
+<main><div class="wrap">
+<h1>Why AI governance matters</h1>
+<p class="meta">Lesson 1 of 4, about 30 minutes. New term? See the <a href="glossary.html">glossary</a>.</p>
+<p><span id="path-badge" class="pill"></span></p>
+<div class="callout tip" id="review-box" style="display:none"><strong>Quick review path.</strong> You already know much of this. Try the flip cards and the governance stack, do the self-check, then move on.</div>
+
+<h2>The hook: a chatbot's promise</h2>
+<div class="card">
+  <p>In 2022 a customer asked an airline's website chatbot about bereavement fares. The chatbot said he could buy a full-price ticket and claim a refund afterwards. That was wrong: the airline's real policy said otherwise, and it refused the refund.</p>
+  <p>In February 2024, a Canadian tribunal ruled against the airline in <em>Moffatt v. Air Canada</em>. The airline had argued that the chatbot was responsible for its own words. The tribunal disagreed: a company is responsible for all information on its website, whether it comes from a static page or a chatbot.</p>
+  <p><strong>Pause and think:</strong> who in that company should have owned the chatbot's accuracy before it went live?</p>
+</div>
+<p>That question is what AI governance answers. <strong>AI governance</strong> is the set of policies, roles, processes and controls that make sure an organisation's AI is lawful, ethical, safe and does what it is meant to do, across its whole lifecycle.</p>
+
+<h2>When AI goes wrong: three cases</h2>
+<p>Click each card to see which governance principle failed.</p>
+<div class="grid g3">
+  <div class="flip"><div class="inner">
+    <div class="face front"><span class="code">Case 1</span><strong>The recruiting tool</strong><p>A large tech company built an AI to rank CVs. Trained on ten years of mostly male hires, it learned to downgrade CVs that mentioned "women's". The project was scrapped (reported by Reuters, 2018).</p><span class="hint">Click to reveal</span></div>
+    <div class="face back"><strong>Fairness and non-discrimination</strong><p>Historical data carried historical bias. Bias testing before deployment, and diverse review of training data, would have caught it.</p></div>
+  </div></div>
+  <div class="flip"><div class="inner">
+    <div class="face front"><span class="code">Case 2</span><strong>The benefits scandal</strong><p>In the Netherlands, tax authorities used risk profiling, including an algorithm that treated dual nationality as a risk factor, to flag childcare-benefit fraud. Thousands of families were wrongly accused, and the government resigned in 2021.</p><span class="hint">Click to reveal</span></div>
+    <div class="face back"><strong>Fairness, transparency and human oversight</strong><p>Families could not see why they were flagged or challenge it effectively, and officials relied on the flags without real scrutiny.</p></div>
+  </div></div>
+  <div class="flip"><div class="inner">
+    <div class="face front"><span class="code">Case 3</span><strong>The chatbot</strong><p>The airline chatbot above gave a customer wrong policy information, and the company was held liable.</p><span class="hint">Click to reveal</span></div>
+    <div class="face back"><strong>Accountability and reliability</strong><p>No one owned the chatbot's accuracy. Testing against real policy and clear ownership were missing.</p></div>
+  </div></div>
+</div>
+
+<h2>Six principles the whole world shares</h2>
+<p>The OECD AI Principles (2019, updated 2024) and the UNESCO Recommendation on the Ethics of AI (2021) were agreed by dozens of governments, and almost every national framework since builds on the same core ideas. Click each card.</p>
+<div class="grid g3" id="principles"></div>
+
+<h2>The global AI governance stack</h2>
+<p>Governance comes in layers. Principles set the direction, laws make some of it mandatory, management standards turn it into an organisational system, and technical standards and tools make it measurable. Click a layer.</p>
+<div class="grid g2">
+  <div id="stack" style="display:flex;flex-direction:column;gap:6px;align-items:center"></div>
+  <div class="card" id="stack-d" style="margin:0"><p class="muted">Select a layer to see what sits there and who uses it.</p></div>
+</div>
+
+<div data-role="governance" class="callout role"><strong>For governance, risk and compliance:</strong> anchor your programme in the management-standard layer (ISO/IEC 42001 or NIST AI RMF). It lets you show compliance with many different national laws from one system.</div>
+<div data-role="technical" class="callout role"><strong>For technical and product roles:</strong> the bottom layer is yours. Bias tests, robustness tests, logging and documentation are the evidence every layer above relies on.</div>
+<div data-role="leader" class="callout role"><strong>For leaders:</strong> the airline case shows that liability lands on the organisation, not on the AI vendor or the model. Boards are increasingly expected to know where AI is used and who owns its risks.</div>
+
+<h2>Key facts to remember</h2>
+<p>The facts the quizzes and the final assessment draw on, in one place. Some of it also appears inside the tools above.</p>
+<div class="card" style="overflow-x:auto"><table>
+<tr><th>Topic</th><th>What to remember</th></tr>
+<tr><td><strong>Fairness</strong></td><td>AI should not create or reinforce unjust bias. Historical data can carry historical bias, so test for bias before launch and keep checking.</td></tr>
+<tr><td><strong>Transparency and explainability</strong></td><td>People should know when AI is used and be able to understand the main reasons for its outputs.</td></tr>
+<tr><td><strong>Accountability</strong></td><td>A named person or team owns each AI system. An organisation stays responsible for AI it buys from a vendor, and "the model just followed the data" is never an excuse.</td></tr>
+<tr><td><strong>Human oversight</strong></td><td>Humans can monitor, question and override AI, in proportion to the risk. People affected by a decision should be able to challenge it, for example by appealing to a human.</td></tr>
+<tr><td><strong>Privacy and data governance</strong></td><td>Personal data is collected and used lawfully, minimally and securely.</td></tr>
+<tr><td><strong>Safety and robustness</strong></td><td>AI works reliably, resists attacks and fails safely.</td></tr>
+<tr><td><strong>Layer 1: Principles and values</strong></td><td>OECD AI Principles, UNESCO Recommendation, G7 Hiroshima Code. Shared worldwide, so build a global approach on this layer.</td></tr>
+<tr><td><strong>Layer 2: Laws and treaties</strong></td><td>Council of Europe Framework Convention, national and regional laws such as the EU AI Act. Binding, with enforcement.</td></tr>
+<tr><td><strong>Layer 3: Management standards</strong></td><td>ISO/IEC 42001 and NIST AI RMF. How an organisation runs AI governance day to day.</td></tr>
+<tr><td><strong>Layer 4: Technical standards and tools</strong></td><td>ISO/IEC 22989, 23894 and 42005, bias tests, model cards and evaluation benchmarks. They produce the evidence the other layers rely on.</td></tr>
+</table></div>
+
+<h2>Check your understanding</h2>
+<div id="check"></div>
+
+<h2>Key takeaways</h2>
+<div class="card"><ul class="takeaways">
+  <li>AI governance is the policies, roles, processes and controls that keep AI lawful, ethical, safe and effective across its lifecycle.</li>
+  <li>Real failures usually trace back to missing fairness testing, transparency, human oversight or clear ownership.</li>
+  <li>Six principles recur worldwide: fairness, transparency, accountability, human oversight, privacy, and safety and robustness.</li>
+  <li>Governance works in four layers: principles, laws and treaties, management standards, and technical standards and tools.</li>
+  <li>Organisations stay responsible for what their AI does.</li>
+</ul></div>
+<h3>Further reading</h3>
+<ul>
+  <li><a href="https://oecd.ai/en/ai-principles" target="_blank" rel="noopener">OECD AI Principles</a></li>
+  <li><a href="https://www.unesco.org/en/artificial-intelligence/recommendation-ethics" target="_blank" rel="noopener">UNESCO Recommendation on the Ethics of Artificial Intelligence</a></li>
+  <li><a href="https://decisions.civilresolutionbc.ca/crt/crtd/en/item/525448/index.do" target="_blank" rel="noopener">Moffatt v. Air Canada, 2024 BCCRT 149</a></li>
+</ul>
+<p class="noprint"><button class="btn" id="complete">Mark lesson complete</button></p>
+<div class="lesson-nav noprint" id="lesson-nav"></div>
+</div></main>
+<footer><div class="wrap"><p>AI Governance and Regulation, a self-paced course by Prajindra. Content current as of December 2026. Licensed CC BY 4.0. Educational material, not legal advice.</p></div></footer>
+<script src="assets/js/core.js"></script><script src="assets/js/course.js"></script>
+<script>
+const P = [
+ ['P1','Fairness','AI should not create or reinforce unjust bias against people or groups.'],
+ ['P2','Transparency and explainability','People should know when AI is used and be able to understand the main reasons for its outputs.'],
+ ['P3','Accountability','A named person or team owns each AI system and answers for its outcomes.'],
+ ['P4','Human oversight','Humans can monitor, question and override AI, in proportion to the risk.'],
+ ['P5','Privacy and data governance','Personal data is collected and used lawfully, minimally and securely.'],
+ ['P6','Safety and robustness','AI works reliably, resists attacks and fails safely.']
+];
+const pw = document.getElementById('principles');
+P.forEach(p=>{ const d = document.createElement('div'); d.className = 'flip'; d.innerHTML = '<div class="inner"><div class="face front"><span class="code"></span><strong style="font-family:var(--font-display);font-size:var(--text-xl);line-height:1.1"></strong><span class="hint">Click for definition</span></div><div class="face back"><strong></strong><p></p></div></div>';
+  d.querySelector('.front .code').textContent = p[0]; d.querySelectorAll('strong')[0].textContent = p[1]; d.querySelectorAll('strong')[1].textContent = p[1]; d.querySelector('.back p').textContent = p[2]; pw.appendChild(d); });
+Course.init(COURSE); Course.lessonFooter('l1');
+if(Course.s.path.l1==='review') document.getElementById('review-box').style.display='block';
+const S = [
+ ['Principles and values','var(--series-1)','52%','Broad, voluntary commitments agreed by governments.',['OECD AI Principles (2019, updated 2024)','UNESCO Recommendation on the Ethics of AI (2021)','G7 Hiroshima Process Code of Conduct for advanced AI (2023)'],'Use them to set your organisation\'s AI values and policy.'],
+ ['Laws and treaties','var(--series-3)','68%','Binding rules with enforcement.',['Council of Europe Framework Convention on AI (2024), the first binding international AI treaty','National and regional AI laws, such as the EU AI Act and South Korea\'s AI Basic Act','Existing laws that already apply to AI: data protection, consumer protection, anti-discrimination'],'Use them to know what you must do in each market.'],
+ ['Management system standards','var(--series-4)','84%','How an organisation runs AI governance day to day.',['ISO/IEC 42001 (2023): certifiable AI management system','NIST AI Risk Management Framework (2023)'],'Use them to build one programme that satisfies many laws.'],
+ ['Technical standards and tools','var(--series-2)','100%','How to measure and test.',['ISO/IEC 22989 (AI concepts and terms), ISO/IEC 23894 (AI risk management), ISO/IEC 42005 (AI impact assessment)','Testing toolkits, model cards and evaluation benchmarks'],'Use them to produce evidence that your AI is safe and fair.']
+];
+const st = document.getElementById('stack');
+S.forEach((s,i)=>{ const d = document.createElement('div'); d.className = 'tier'; d.tabIndex = 0; d.style.width = s[2]; d.style.background = s[1]; d.textContent = (i+1) + '. ' + s[0];
+  const sel = ()=>{ st.querySelectorAll('.tier').forEach(x=>x.classList.remove('sel')); d.classList.add('sel'); const b = document.getElementById('stack-d'); b.innerHTML = '<h3 style="margin-top:0"></h3><p></p><ul></ul><p class="callout tip" style="margin:0"></p>';
+    b.querySelector('h3').textContent = s[0]; b.querySelector('p').textContent = s[3]; s[4].forEach(x=>{ const li = document.createElement('li'); li.textContent = x; b.querySelector('ul').appendChild(li); }); b.querySelector('.callout').textContent = s[5]; };
+  d.addEventListener('click', sel); d.addEventListener('keydown', e=>{ if(e.key==='Enter') sel(); }); st.appendChild(d); });
+Course.quiz(document.getElementById('check'), [
+ {q:'A bank deploys a vendor\'s AI credit model that later discriminates against some applicants. Who is responsible to customers and regulators?', opts:['Only the vendor that built the model','The bank, as the organisation using the AI (the vendor may share responsibility)','No one, because the decision was automated'], a:1, why:'Organisations remain responsible for the AI they deploy. Contracts can share liability with vendors, but they do not remove the deployer\'s duties.'},
+ {q:'Which principle is mainly about being able to challenge or override an AI decision?', opts:['Privacy','Human oversight','Robustness'], a:1, why:'Human oversight means people can monitor, question and override AI in proportion to the risk.'},
+ {q:'A company wants one governance approach that works in many countries. Which layer of the stack should it build on?', opts:['Principles only','Management system standards such as ISO/IEC 42001 or NIST AI RMF','Each country\'s law separately, with nothing shared'], a:1, why:'Management system standards turn principles into a repeatable programme, which can then be mapped to each country\'s laws.'}
+], {name:'c1'});
+</script>
+</body></html>
